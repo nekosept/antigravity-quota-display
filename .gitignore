@@ -1,0 +1,9 @@
+firmware/.pio/
+firmware/.vscode/
+pc-sender/__pycache__/
+pc-sender/sender.log
+*.pyc
+*.bin
+*.elf
+.DS_Store
+Thumbs.db
